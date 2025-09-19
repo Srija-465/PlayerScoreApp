@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id = "@+id/scoreApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text = "@string/player_score_app"
+        android:textSize="40sp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginVertical="30dp"
+
+
+        />
+
+    <TextView
+        android:id="@+id/playerA"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text ="@string/player_a"
+        android:textSize="40sp"
+        android:layout_below = "@+id/scoreApp"
+        android:layout_margin="30dp"
+
+        />
+
+    <TextView
+        android:id="@+id/Zero1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/playerA"
+        android:layout_marginLeft="60dp"
+        android:text="@string/_0"
+        android:textSize="60sp"
+        android:layout_marginBottom="30dp"
+
+        />
+    <Button
+        android:id="@+id/playerA_plus"
+        android:layout_width="60dp"
+        android:layout_height="65dp"
+        android:text="+"
+        android:textSize="18sp"
+        android:padding="20dp"
+        android:layout_alignTop="@id/playerA"
+        android:layout_toRightOf="@id/playerA"
+        android:layout_marginLeft="45dp"
+        android:layout_marginRight="30dp"
+        />
+
+    <Button
+        android:id="@+id/playerA_sub"
+        android:layout_width="60dp"
+        android:layout_height="65dp"
+        android:layout_below="@id/playerA_plus"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="39dp"
+        android:layout_marginEnd="48dp"
+        android:padding="20dp"
+        android:text="-"
+        android:textSize="18sp" />
+
+
+    <View
+        android:id="@+id/middle_line"
+        android:layout_width="match_parent"
+        android:layout_height="3dp"
+        android:background="#CCCCCC"
+        android:layout_below="@id/Zero1"
+        />
+
+    <TextView
+        android:id="@+id/playerB"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/middle_line"
+        android:layout_margin="40dp"
+        android:layout_marginVertical="30dp"
+        android:text="Player B"
+        android:textSize="40sp" />
+    <TextView
+        android:id="@+id/Zero2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/playerB"
+        android:layout_marginLeft="60dp"
+        android:text="@string/_0"
+        android:textSize="60sp"
+
+        />
+
+    <Button
+        android:id="@+id/playerA_plus1"
+        android:layout_width="60dp"
+        android:layout_height="65dp"
+        android:text="+"
+        android:textSize="18sp"
+        android:padding="20dp"
+        android:layout_alignTop="@id/playerB"
+        android:layout_toRightOf="@id/playerB"
+        android:layout_marginLeft="30dp"
+        android:layout_marginRight="40dp" />
+
+
+    <Button
+        android:id="@+id/playerA_sub1"
+        android:layout_width="60dp"
+        android:layout_height="65dp"
+        android:layout_below="@id/playerB"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="0dp"
+        android:layout_marginEnd="42dp"
+        android:padding="20dp"
+        android:text="-"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/reset_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Reset Scores"
+        android:backgroundTint="#2196F3"
+        android:textColor="@android:color/white"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="50dp" />
+
+</RelativeLayout>

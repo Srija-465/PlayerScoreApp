@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PlayerScoreApp</string>
+    <string name="playerscoreapp">PlayerScoreApp</string>
+    <string name="player_a">Player A</string>
+    <string name="player_score_app">Player Score App</string>
+    <string name="_0">0</string>
+    <string name="add">+</string>
+    <string name="_minus">-</string>
+</resources>
